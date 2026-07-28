@@ -331,7 +331,7 @@ export default function Home() {
 
       <Section title="Dialog / DropdownMenu">
         <Dialog>
-          <DialogTrigger render={<Button variant="outline">Abrir dialog</Button>} />
+          <DialogTrigger asChild><Button variant="outline">Abrir dialog</Button></DialogTrigger>
           <DialogContent>
             <DialogHeader>
               <DialogTitle>Confirmar ação</DialogTitle>
@@ -347,7 +347,7 @@ export default function Home() {
         </Dialog>
 
         <DropdownMenu>
-          <DropdownMenuTrigger render={<Button variant="outline">Menu</Button>} />
+          <DropdownMenuTrigger asChild><Button variant="outline">Menu</Button></DropdownMenuTrigger>
           <DropdownMenuContent>
             <DropdownMenuLabel>Minha conta</DropdownMenuLabel>
             <DropdownMenuSeparator />
@@ -359,7 +359,7 @@ export default function Home() {
       </Section>
 
       <Section title="Accordion">
-        <Accordion className="w-80">
+        <Accordion type="single" collapsible className="w-80">
           <AccordionItem value="item-1">
             <AccordionTrigger>O que é Whitelabel DS?</AccordionTrigger>
             <AccordionContent>
@@ -377,7 +377,7 @@ export default function Home() {
 
       <Section title="Alert Dialog">
         <AlertDialog>
-          <AlertDialogTrigger render={<Button variant="outline">Abrir alert dialog</Button>} />
+          <AlertDialogTrigger asChild><Button variant="outline">Abrir alert dialog</Button></AlertDialogTrigger>
           <AlertDialogContent>
             <AlertDialogHeader>
               <AlertDialogTitle>Confirmar exclusão</AlertDialogTitle>
@@ -460,7 +460,7 @@ export default function Home() {
 
       <Section title="Collapsible">
         <Collapsible className="w-64">
-          <CollapsibleTrigger render={<Button variant="outline" className="w-full justify-between">Mostrar detalhes</Button>} />
+          <CollapsibleTrigger asChild><Button variant="outline" className="w-full justify-between">Mostrar detalhes</Button></CollapsibleTrigger>
           <CollapsibleContent className="mt-2 rounded-lg border p-3 text-sm text-muted-foreground">
             Conteúdo colapsável aqui.
           </CollapsibleContent>
@@ -498,7 +498,7 @@ export default function Home() {
 
       <Section title="Drawer">
         <Drawer>
-          <DrawerTrigger render={<Button variant="outline">Abrir drawer</Button>} />
+          <DrawerTrigger asChild><Button variant="outline">Abrir drawer</Button></DrawerTrigger>
           <DrawerContent>
             <DrawerHeader>
               <DrawerTitle>Drawer</DrawerTitle>
@@ -513,7 +513,7 @@ export default function Home() {
 
       <Section title="Hover Card">
         <HoverCard>
-          <HoverCardTrigger render={<Button variant="link">@exemplo</Button>} />
+          <HoverCardTrigger asChild><Button variant="link">@exemplo</Button></HoverCardTrigger>
           <HoverCardContent>
             <p className="text-sm font-medium">Whitelabel DS</p>
             <p className="text-xs text-muted-foreground">Design system da Bullet.</p>
@@ -616,7 +616,7 @@ export default function Home() {
 
       <Section title="Popover">
         <Popover>
-          <PopoverTrigger render={<Button variant="outline">Abrir popover</Button>} />
+          <PopoverTrigger asChild><Button variant="outline">Abrir popover</Button></PopoverTrigger>
           <PopoverContent>
             <p className="text-sm">Conteúdo do popover aqui.</p>
           </PopoverContent>
@@ -678,7 +678,7 @@ export default function Home() {
 
       <Section title="Sheet">
         <Sheet>
-          <SheetTrigger render={<Button variant="outline">Abrir sheet</Button>} />
+          <SheetTrigger asChild><Button variant="outline">Abrir sheet</Button></SheetTrigger>
           <SheetContent>
             <SheetHeader>
               <SheetTitle>Sheet</SheetTitle>
@@ -687,7 +687,7 @@ export default function Home() {
           </SheetContent>
         </Sheet>
         <Sheet>
-          <SheetTrigger render={<Button variant="outline">Sheet esquerda</Button>} />
+          <SheetTrigger asChild><Button variant="outline">Sheet esquerda</Button></SheetTrigger>
           <SheetContent side="left">
             <SheetHeader>
               <SheetTitle>Sheet Esquerda</SheetTitle>
@@ -751,12 +751,12 @@ export default function Home() {
       </Section>
 
       <Section title="Toggle Group">
-        <ToggleGroup multiple>
+        <ToggleGroup type="multiple">
           <ToggleGroupItem value="bold">B</ToggleGroupItem>
           <ToggleGroupItem value="italic">I</ToggleGroupItem>
           <ToggleGroupItem value="underline">U</ToggleGroupItem>
         </ToggleGroup>
-        <ToggleGroup variant="outline" spacing={0}>
+        <ToggleGroup type="single" variant="outline">
           <ToggleGroupItem value="left">L</ToggleGroupItem>
           <ToggleGroupItem value="center">C</ToggleGroupItem>
           <ToggleGroupItem value="right">R</ToggleGroupItem>
@@ -766,11 +766,11 @@ export default function Home() {
       <Section title="Tooltip">
         <TooltipProvider>
           <Tooltip>
-            <TooltipTrigger render={<Button variant="outline">Hover me</Button>} />
+            <TooltipTrigger asChild><Button variant="outline">Hover me</Button></TooltipTrigger>
             <TooltipContent>Dica de ferramenta</TooltipContent>
           </Tooltip>
           <Tooltip>
-            <TooltipTrigger render={<Button>Outro</Button>} />
+            <TooltipTrigger asChild><Button>Outro</Button></TooltipTrigger>
             <TooltipContent side="right">À direita</TooltipContent>
           </Tooltip>
         </TooltipProvider>
