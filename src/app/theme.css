@@ -1,0 +1,23 @@
+/* ─────────────────────────────────────────────────────────────
+ * CLIENT THEME — edit only this file to rebrand.
+ * Overrides base tokens from globals.css. Add more vars here
+ * if the client needs to override anything else (see globals.css
+ * :root {...} for the full list of neutral defaults).
+ * ───────────────────────────────────────────────────────────── */
+
+:root {
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --radius: 0.625rem;
+}
+
+.dark {
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+}
